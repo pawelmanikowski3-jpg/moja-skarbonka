@@ -1,9 +1,0 @@
-{
-  "name": "Moja Skarbonka",
-  "short_name": "Skarbonka",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#0b100e",
-  "theme_color": "#101713",
-  "lang": "pl"
-}
